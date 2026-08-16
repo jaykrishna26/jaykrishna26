@@ -1,221 +1,157 @@
-# 🔧 Configurable Logging and Debugging System Using C Preprocessor Directives
+# 👋 Hi, I'm Jayakrishna
 
-## 📌 Overview
+### Embedded Systems Engineer | Embedded C | ARM7 | Bare-Metal Programming
 
-This project demonstrates the **design and implementation of a configurable logging and debugging system using C preprocessor directives**.
-
-The system allows developers to enable or disable different logging levels during compilation using preprocessor directives such as `#define`, `#ifdef`, `#ifndef`, `#if`, `#else`, and `#endif`.
-
-This approach is especially useful in **Embedded C and firmware development**, where debugging messages may be required during development but can be disabled in the final production build.
+I'm an **Embedded Systems Engineer** with hands-on experience in **Embedded C, ARM-based microcontrollers, bare-metal programming, and communication protocols**. I enjoy developing low-level embedded applications and understanding how hardware and software work together.
 
 ---
 
-## 🎯 Objectives
+## 🚀 About Me
 
-* Implement a configurable logging system using C.
-* Understand and apply C preprocessor directives.
-* Enable or disable debugging messages at compile time.
-* Support multiple logging levels.
-* Reduce unnecessary logging code in production builds.
-* Improve debugging and maintainability of C programs.
-
----
-
-## 🛠️ Technologies Used
-
-* **Language:** C
-* **Concepts:** C Preprocessor, Macros, Conditional Compilation
-* **Compiler:** GCC
-* **Platform:** Linux / Ubuntu
+* 🎓 B.Tech in **Electronics & Communication Engineering (ECE)**
+* 💻 Skilled in **C, C++, and Embedded C**
+* 🔧 Working with **ARM7 / LPC2129 microcontrollers**
+* ⚙️ Interested in **Bare-Metal Embedded Systems**
+* 🔌 Learning and working with **UART, SPI, I2C, and CAN**
+* 🐧 Comfortable with **Linux (Ubuntu) and Windows**
+* 🛠️ Tools: **Keil µVision, Proteus, Flash Magic, VS Code**
+* 📚 Currently undergoing **Advanced Embedded Systems Training at Vector India**
 
 ---
 
-## 🔑 Preprocessor Directives Used
+## 🛠️ Technical Skills
 
-The project uses:
+### Programming
 
-```c
-#define
-#undef
-#ifdef
-#ifndef
-#if
-#else
-#endif
-```
+* C
+* C++
+* Embedded C
 
-These directives control which logging features are included during compilation.
+### Embedded Systems
 
----
+* ARM7
+* LPC2129
+* Bare-Metal Programming
+* RTOS Basics
+* GPIO
+* Timers
 
-## 📊 Logging Levels
+### Communication Protocols
 
-| Log Level | Purpose                                        |
-| --------- | ---------------------------------------------- |
-| `DEBUG`   | Detailed information useful during development |
-| `INFO`    | General information about program execution    |
-| `WARNING` | Indicates a possible problem                   |
-| `ERROR`   | Indicates an error or failure                  |
+* UART
+* SPI
+* I2C
+* CAN
 
----
+### Tools
 
-## ⚙️ How It Works
+* Keil µVision
+* Proteus
+* Flash Magic
+* VS Code
 
-Logging macros are conditionally compiled depending on the configuration.
+### Operating Systems
 
-Example:
-
-```c
-#define DEBUG
-
-#ifdef DEBUG
-#define LOG_DEBUG(msg) printf("[DEBUG] %s\n", msg)
-#else
-#define LOG_DEBUG(msg)
-#endif
-```
-
-### When DEBUG is enabled
-
-```text
-[DEBUG] System initialized
-```
-
-### When DEBUG is disabled
-
-The debug statement is removed during **preprocessing**, so it does not generate unnecessary logging code in the final build.
+* Linux / Ubuntu
+* Windows
 
 ---
 
-## 💻 Example Configuration
+## 📂 Projects
 
-Debug mode can be enabled in the source code:
+### 🚗 Vehicle Speed Detection Using Arduino and IR Sensors
 
-```c
-#define DEBUG
-```
+**Technologies:** Arduino Uno, IR Sensors, LCD, Buzzer
 
-It can also be enabled during compilation:
+A system designed to detect vehicle speed using IR sensors and display the detected speed on an LCD. When the vehicle exceeds the predefined speed limit, the system generates an alert using a buzzer.
 
-```bash
-gcc -DDEBUG main.c -o main
-```
+**Key Features:**
 
-Run the program:
-
-```bash
-./main
-```
+* Vehicle speed detection
+* LCD speed display
+* Over-speed detection
+* Buzzer-based alert system
 
 ---
 
-## 📁 Project Structure
+### 🗳️ Biometric-Based Voting Machine Using Verilog
 
-```text
-Configurable-Logging-System/
-│
-├── main.c
-├── logging.h
-├── README.md
-└── output/
-```
+**Technologies:** Verilog, FPGA Module, Buttons, LCD, Buzzer
 
----
+A secure voting system designed using biometric authentication to identify voters using their unique fingerprints.
 
-## 🚀 Compilation
+**Key Features:**
 
-Clone the repository:
-
-```bash
-git clone <your-repository-url>
-```
-
-Move into the project directory:
-
-```bash
-cd Configurable-Logging-System
-```
-
-Compile:
-
-```bash
-gcc main.c -o main
-```
-
-Run:
-
-```bash
-./main
-```
-
-To enable debug logging:
-
-```bash
-gcc -DDEBUG main.c -o main
-./main
-```
+* Fingerprint-based voter identification
+* Secure voting process
+* LCD display
+* Buzzer indication
+* FPGA-based implementation
 
 ---
 
-## 🔍 Key Features
+## 💼 Internship Experience
 
-* ✅ Compile-time logging configuration
-* ✅ Multiple logging levels
-* ✅ Simple macro-based implementation
-* ✅ Easy to enable or disable debugging
-* ✅ No changes required to application logic
-* ✅ Suitable for Embedded C applications
-* ✅ Helps reduce unnecessary debug output
+### Embedded Systems Intern — AcenAAr Technology Pvt. Ltd.
 
----
+**Nov 2025 – Mar 2026**
 
-## 🌐 Applications
+Gained practical experience in **Embedded C programming and ARM7 microcontrollers**, with exposure to GPIO, UART, timers, Proteus, and embedded development concepts.
 
-This concept can be used in:
+### Full Stack Web Development Intern — Certify
 
-* Embedded Systems
-* Microcontroller Firmware
-* Device Drivers
-* IoT Devices
-* Automotive Systems
-* Real-Time Embedded Applications
-* System Software
+**May 2025 – July 2025**
+
+Gained basic practical exposure to:
+
+* HTML
+* CSS
+* Python
+* MySQL
+* Frontend and backend development
 
 ---
 
-## 📚 Learning Outcomes
+## 🎓 Professional Training
 
-Through this project, I gained practical knowledge of:
+### Advanced Embedded Systems Training — Vector India Pvt. Ltd.
 
-* C preprocessor directives
-* Conditional compilation
-* Macro implementation
-* Compile-time configuration
+**April 2026 – Present**
+
+Currently developing practical skills in:
+
+* Embedded C programming
+* ARM-based microcontrollers
+* Real-time embedded applications
+* UART, SPI, and I2C
 * Debugging techniques
-* Modular C programming
-* Embedded software development concepts
+* Embedded development tools
 
 ---
 
-## 🔮 Future Enhancements
+## 📜 Certifications
 
-* Add timestamp support.
-* Add UART-based logging.
-* Store logs in a file.
-* Add configurable verbosity levels.
-* Add log filtering.
-* Integrate with ARM microcontrollers.
-* Add RTOS-based logging support.
+* 🏆 **NPTEL – Introduction to Internet of Things**
 
----
-
-## 👨‍💻 Author
-
-**Jayakrishna**
-
-Embedded Systems Engineer
-**Skills:** C, Embedded C, ARM LPC, Bare-Metal Programming, UART, SPI, I2C, CAN.
+  * IIT Kharagpur
+  * Elite – 61%
+* **Full-Stack Web Development** – NativeSoftTech
+* **Microchip Embedded System Development** – Eduskills
 
 ---
 
-⭐ **If you find this project useful, consider giving the repository a star!**
+## 🎯 Career Objective
+
+I am looking for an opportunity as an **Embedded Software Engineer / Embedded Systems Engineer**, where I can apply my knowledge of Embedded C, microcontrollers, communication protocols, and bare-metal programming while continuously learning and contributing to real-world embedded products.
+
+---
+
+## 📫 Connect With Me
+
+* 💼 LinkedIn: [Jayakrishna on LinkedIn](https://www.linkedin.com/in/jay-krishna)
+
+---
+
+⭐ **Thanks for visiting my GitHub profile!**
+
+If you find my projects useful, feel free to explore my repositories and connect with me.
